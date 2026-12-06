@@ -10,6 +10,9 @@ import { StoreProvider } from "@/lib/store";
 import { Nav } from "@/components/Nav";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://divascura.vercel.app"),
+  openGraph: { type: "website", siteName: "DiVascura", url: "/", images: [{ url: "/og.png", width: 1200, height: 627, alt: "DiVascura: diabetes + hypertension, one connected record" }] },
+  twitter: { card: "summary_large_image", images: ["/og.png"] },
   title: "DiVascura · Connected diabetes & hypertension care (concept MVP)",
   description: "One shared record, two care modules (diabetes, heart & hypertension), three portals and a safety-first AI agent. Concept MVP with simulated data.",
 };

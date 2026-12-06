@@ -45,7 +45,7 @@ export default function About() {
         <dl className="divide-y divide-line">{SOURCES.map(([k, v]) => <div key={k} className="grid gap-1 py-3 sm:grid-cols-[230px_1fr]"><dt className="font-bold">{k}</dt><dd className="text-ink/80">{v}</dd></div>)}</dl>
         <p className="mt-3 text-sm text-stone">Full list: <a className="underline" href="https://github.com/ua6546830-ai/divascura/blob/main/docs/SOURCES.md">docs/SOURCES.md</a>. Thresholds are pending clinician review.</p>
       </section>
-      <p className="mt-6 text-sm text-stone">No patient outcomes, interviews, partnerships or device API access are claimed. Product and institution names are used descriptively; no endorsement is implied. Source code: <a className="underline" href="https://github.com/ua6546830-ai/divascura">github.com/ua6546830-ai/divascura</a>.</p>
+      <p className="mt-6 text-sm text-stone">No patient outcomes, interviews, partnerships or device API access are claimed. Product and institution names are used descriptively; no endorsement is implied. Source code: <a className="underline" href="https://github.com/ua6546830-ai/divascura">github.com/ua6546830-ai/divascura</a>. Live: <a className="underline" href="https://divascura.vercel.app">divascura.vercel.app</a>.</p>
     </div>
   );
 }

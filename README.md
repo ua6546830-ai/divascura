@@ -11,7 +11,7 @@
 
 > ⚠️ Concept MVP with **simulated data only**. It is not a medical device and not for clinical use. No patient outcomes, interviews, partnerships, endorsements or device API access are claimed.
 
-**Live demo:** see the repository's About section. **Try the guided demo** at `/demo`, about 60 seconds long.
+**Live demo:** https://divascura.vercel.app · **Try the guided demo:** https://divascura.vercel.app/demo (about 60 seconds).
 
 ## What's working
 

@@ -1,6 +1,6 @@
 # DiVascura: marketing copy
 
-Replace `[LIVE LINK]` with your Vercel URL after you deploy. Until then, use the GitHub link.
+**Live MVP:** https://divascura.vercel.app · **Code:** https://github.com/ua6546830-ai/divascura
 Rules this copy follows: no outcome claims, no endorsements, no real patients. Keep the "simulated data" line.
 
 | File | Use | Size |
@@ -33,7 +33,7 @@ What it is not: a medical device, a diagnosis tool or a finished product. It run
 
 It's open source with 36 automated tests, and I'm presenting it at HealthaCon 2026.
 
-Try it: [LIVE LINK]
+Try it: https://divascura.vercel.app
 Code: https://github.com/ua6546830-ai/divascura
 
 I'd value feedback from doctors, pharmacists, caregivers and anyone living with diabetes or high BP. What would make you trust and use something like this?
@@ -58,14 +58,14 @@ Swipe to see how it works →
 ---
 
 ## Story text (07)
-Sticker: "Would you share health alerts with your family? Yes / No" (poll). Link sticker: [LIVE LINK]
+Sticker: "Would you share health alerts with your family? Yes / No" (poll). Link sticker: https://divascura.vercel.app
 
 ## X / Twitter
 Built a working MVP: DiVascura puts diabetes + BP in one record, with patient, family and doctor portals and a safety-first AI agent (English · Urdu · Roman Urdu). Simulated data, open source. Feedback welcome 👇
-[LIVE LINK] · github.com/ua6546830-ai/divascura #DigitalHealth #AIinHealthcare
+https://divascura.vercel.app · github.com/ua6546830-ai/divascura #DigitalHealth #AIinHealthcare
 
 ## WhatsApp (to doctors / pharmacists for feedback)
-Assalam-o-alaikum! I've built a working prototype called DiVascura that connects diabetes and BP care in one record, for the patient, the family and the doctor. It uses simulated data only. Could you spare 15 minutes to look at it and tell me what's wrong with it? [LIVE LINK]. JazakAllah!
+Assalam-o-alaikum! I've built a working prototype called DiVascura that connects diabetes and BP care in one record, for the patient, the family and the doctor. It uses simulated data only. Could you spare 15 minutes to look at it and tell me what's wrong with it? https://divascura.vercel.app. JazakAllah!
 
 ## Alt text
 - **Carousel 01:** Dark green slide with the headline "Chronic care needs continuity." A gold glucose line and a green blood pressure line merge into one.
