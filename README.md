@@ -33,6 +33,12 @@
 - DRAP software-as-medical-device assessment.
 - A supervised, ethics-approved pilot.
 
+## Sources and pitch
+
+- [docs/SOURCES.md](docs/SOURCES.md): every reference, numbered exactly as cited in the pitch deck, with where each one is used in the code.
+- [docs/STRATEGY.md](docs/STRATEGY.md): strategy report that separates what is built from what is proposed.
+- [docs/pitch/](docs/pitch/): HealthaCon 2026 pitch deck (PDF) and source register.
+
 ## Run locally
 
 ```bash
