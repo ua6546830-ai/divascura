@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DiVascura
 
-## Getting Started
+**From isolated conversations to connected care.** A concept MVP for HealthaCon 2026 (AI in Healthcare track). It evolves the idea behind two WhatsApp health bots, DiBot (diabetes) and Heartline (hypertension), into one connected platform:
 
-First, run the development server:
+- **1 shared longitudinal record**: BP, glucose, HbA1c, medicines, doses, appointments, consent, notes, alerts and an audit trail.
+- **2 care modules**: Diabetes Care and Heart & Hypertension Care, both working.
+- **3 portals**: patient, caregiver and doctor, each a view of the same record, filtered by the patient's consent.
+- **An AI agent**: an orchestrator that calls tools over the patient's own record and an approved knowledge base, then answers in English, Urdu or Roman Urdu. Safety rules always run before it.
+
+> ⚠️ Concept MVP with **simulated data only**. It is not a medical device and not for clinical use. No patient outcomes, interviews, partnerships, endorsements or device API access are claimed.
+
+**Live demo:** see the repository's About section. **Try the guided demo** at `/demo`, about 60 seconds long.
+
+## What's working
+
+| Area | Implementation |
+|---|---|
+| BP rules | Validation, ISH 2020 classification, an urgent rule for readings ≥180/110 that shows emergency guidance (no AI involved), and the 7-day mean compared with the previous week. See `lib/clinical/bp.ts`. |
+| Glucose rules | Readings in mg/dL or mmol/L, bands from the ADA and TIR consensus, hypoglycaemia levels 1 and 2, in-range %, and a GMI estimate. See `lib/clinical/glucose.ts`. |
+| Rules engine | Flags missed readings, missed doses and missed appointments, urgent readings, and BP sustained above target. Deterministic and de-duplicated. See `lib/rules.ts`. |
+| Consent | The patient controls sharing with the doctor, caregiver alerts and caregiver access to readings. Every alert is routed by consent. See `lib/consent.ts`. |
+| AI agent | Uses `claude-opus-5-5` with tools: `get_bp_summary`, `get_glucose_summary`, `get_medications_and_adherence`, `get_alerts_and_appointments` and `search_approved_knowledge`. A server-side fallback handles refusals. Without an API key, an offline rule-based agent with the same orchestration shape answers instead. See `lib/agent/*` and `app/api/agent/route.ts`. |
+| Clinical boundaries | Red-flag detection in English, Roman Urdu and Urdu returns fixed emergency text. Requests to change a dose are deferred to the doctor. The agent never diagnoses or prescribes. |
+| Doctor tools | Worklist sorted by open alerts, combined trend charts with gap shading, adherence per medicine, AI pre-visit summary, notes, audit trail and a printable report. |
+| Tests | 36 unit tests covering classification, routing, consent, safety and the agent. Run them with `npm test`. |
+
+## Proposed (not built)
+
+- EvoCheck CGM and BP-monitor sync. This needs manufacturer-approved API, SDK or export access.
+- Production backend: Postgres with row-level security, real authentication and encryption.
+- WhatsApp and SMS delivery.
+- Clinician review of the knowledge base.
+- DRAP software-as-medical-device assessment.
+- A supervised, ethics-approved pilot.
+
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm test
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Optional: set `ANTHROPIC_API_KEY` to switch on the live Claude agent. Without it, the offline agent is used.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The app deploys on Vercel with zero configuration and needs no environment variables. Import the repository at vercel.com/new. To enable the live agent, add `ANTHROPIC_API_KEY` as an environment variable.
 
-## Learn More
+## Architecture
 
-To learn more about Next.js, take a look at the following resources:
+```mermaid
+flowchart LR
+  P[Patient portal] --> R[(Shared record)]
+  C[Caregiver portal] --> R
+  D[Doctor portal] --> R
+  R --> E[Rules engine<br/>deterministic]
+  E -->|consent routing| C & D & P
+  P --> S{Safety layer}
+  S -->|red flag| X[Fixed emergency text]
+  S --> O[AI orchestrator]
+  O --> T1[BP tool] & T2[Glucose tool] & T3[Adherence tool] & T4[Alerts tool] & T5[Approved KB]
+  T1 & T2 & T3 & T4 --> R
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Built by Uzair Ahmad, Pharm.D candidate at FUUAST. Product and institution names are used descriptively; no affiliation or endorsement is implied. MIT licence.
