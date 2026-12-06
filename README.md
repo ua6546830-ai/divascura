@@ -1,5 +1,7 @@
 # DiVascura
 
+![DiVascura: one record, two conditions, three portals](marketing/03_github-social-preview_1280x640.png)
+
 **From isolated conversations to connected care.** A concept MVP for HealthaCon 2026 (AI in Healthcare track). It evolves the idea behind two WhatsApp health bots, DiBot (diabetes) and Heartline (hypertension), into one connected platform:
 
 - **1 shared longitudinal record**: BP, glucose, HbA1c, medicines, doses, appointments, consent, notes, alerts and an audit trail.
@@ -37,6 +39,7 @@
 
 - [docs/SOURCES.md](docs/SOURCES.md): every reference, numbered exactly as cited in the pitch deck, with where each one is used in the code.
 - [docs/STRATEGY.md](docs/STRATEGY.md): strategy report that separates what is built from what is proposed.
+- [marketing/](marketing/): banners, LinkedIn post, Instagram carousel, story, poster and ready-to-post captions ([CAPTIONS.md](marketing/CAPTIONS.md)).
 - [docs/pitch/](docs/pitch/): HealthaCon 2026 pitch deck (PDF) and source register.
 
 ## Run locally
