@@ -53,9 +53,9 @@ export function GlucoseChart({ data, now, days = 14, gapHours = 14, height = 240
           {g.map(([a, b], i) => <ReferenceArea key={i} x1={a} x2={b} fill="#A76C4B" fillOpacity={0.12} ifOverflow="hidden" />)}
           <ReferenceLine y={70} stroke="#A23B2A" strokeDasharray="3 3" />
           <Tooltip labelFormatter={(v) => tip(Number(v))} formatter={(v) => [`${v} mg/dL`, "Glucose"]} />
-          <Area dataKey="g" stroke="none" fill="#D5B76A" fillOpacity={0.12} isAnimationActive={false} />
+          <Area dataKey="g" stroke="none" fill="#D5B76A" fillOpacity={0.12} isAnimationActive={false} tooltipType="none" />
           <Line dataKey="g" stroke="#8C7230" strokeWidth={2.5} dot={false} isAnimationActive={false} />
-          <Scatter dataKey="g" fill="#8C7230" isAnimationActive={false} />
+          <Scatter dataKey="g" fill="#8C7230" isAnimationActive={false} tooltipType="none" />
         </ComposedChart>
       </ResponsiveContainer>
     </div>
