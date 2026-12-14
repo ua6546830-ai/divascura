@@ -1,6 +1,6 @@
 # Why DiVascura is a web app (for now)
 
-Short answer: the people DiVascura serves are almost all on Android phones with mobile data, and a caregiver or doctor should be able to open a shared record from a link without installing anything. A web app (installable as a PWA) reaches all three roles today, from one codebase. Its real limits, mainly Bluetooth device sync on iPhone, are named below, together with the plan for them.
+Short answer: the people DiVascura serves are almost all on Android phones with mobile data, and a caregiver or doctor should be able to open a shared record from a link without installing anything. A web app reaches all three roles today, from one codebase. Making it installable as a PWA (manifest, offline logging, push reminders) is the next step: the current MVP does not ship a manifest or service worker yet. Its real limits, mainly Bluetooth device sync on iPhone, are named below, together with the plan for them.
 
 Each claim is tagged:
 - **VERIFIED:** taken from the cited source.
@@ -12,7 +12,7 @@ Each claim is tagged:
 ## 1. The audience is on mobile data, and mostly on Android
 - **VERIFIED · subscriptions:** Pakistan had about **210.6 million** telecom subscriptions in FY2025-26, of which **164.2 million** were broadband, for a broadband penetration of **65.1%** (PTA annual report, reported by Dawn and TechJuice). Subscriptions count connections, not people.
 - **VERIFIED · Android share:** Android accounted for about **91%** of mobile web traffic in Pakistan in August 2026, and iOS for about **9%** (StatCounter, mobile-only series). This measures browsing activity, not devices sold.
-- **What it means (OUR DESIGN):** build for Android Chrome first, so the app installs from the browser, works offline and can send push reminders. iPhone users still get the full app in Safari.
+- **What it means (OUR DESIGN, planned):** build for Android Chrome first, so the app installs from the browser, works offline and can send push reminders. iPhone users still get the full app in Safari.
 
 ## 2. A link beats an app store for a care team
 - **OUR DESIGN · roles:** DiVascura has three roles: patient, caregiver and doctor. A daughter checking her mother's alerts, or a doctor opening a pre-visit summary, should not need to find, download and sign in to a new app first. With a web app, one link works on any phone, tablet or clinic computer.

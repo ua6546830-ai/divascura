@@ -1,0 +1,30 @@
+# Display text for each voiced line (markup per spec-grammar). Token count must follow the spoken words.
+REEL = [
+ "Two conditions. / !One patient.",
+ "=Over =34 =million adults / in Pakistan live / with diabetes.",
+ "=Only =12% with high / blood pressure / have it !controlled.",
+ "Her readings / end up in / ^three places.",
+ "So I built !DiVascura.",
+ "One record for / patient, family / and doctor.",
+ "An ~AI that answers / from her own numbers,",
+ "in _English, _Urdu / or _Roman _Urdu.",
+ "Urgent readings trigger / fixed rules and !1122.",
+ "A ^web ^app. / One link, any phone.",
+]
+FILM = [
+ "Two conditions. / !One patient.",
+ "=Over =34 =million adults / in Pakistan live / with diabetes.",
+ "=Only =12% with high / blood pressure / have it !controlled.",
+ "With both, her numbers / sit in ^three places.",
+ "So I built !DiVascura.",
+ "One record for / diabetes and / blood pressure.",
+ "Miss a reading, / and her daughter / is alerted, / with _consent.",
+ "A very high / reading shows / urgent guidance / and !1122 at once.",
+ "Her doctor sees / one combined / trend.",
+ "The ~AI answers / from her / own record,",
+ "in _English, _Urdu / or _Roman _Urdu.",
+ "It runs as a ^web ^app. / One link opens it / on any phone.",
+ "=About =91% of mobile / browsing in Pakistan / is on Android.",
+ "=36 automated tests / run on every change.",
+ "*Planned *next: / device sync and / a smarter agent.",
+]
