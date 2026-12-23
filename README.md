@@ -73,4 +73,4 @@ flowchart LR
 ```
 
 ---
-Built by Uzair Ahmad, Pharm.D candidate at FUUAST. Product and institution names are used descriptively; no affiliation or endorsement is implied. MIT licence.
+Built by Uzair Ahmad, Pharm.D (FUUAST). Product and institution names are used descriptively; no affiliation or endorsement is implied. MIT licence.

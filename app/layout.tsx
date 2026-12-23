@@ -27,7 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Nav />
           <main className="mx-auto max-w-7xl px-4 pb-28 pt-8 sm:px-6 md:pb-16">{children}</main>
           <footer className="no-print mx-auto max-w-7xl px-4 pb-24 text-sm text-stone sm:px-6 md:pb-10">
-            <div className="border-t border-line pt-5">DiVascura is a concept MVP by Uzair Ahmad (Pharm.D candidate, FUUAST) for HealthaCon 2026. Simulated data only. Not a medical device and not for clinical use. No affiliation or endorsement is implied.</div>
+            <div className="border-t border-line pt-5">DiVascura is a concept MVP by Uzair Ahmad (Pharm.D, FUUAST) for HealthaCon 2026. Simulated data only. Not a medical device and not for clinical use. No affiliation or endorsement is implied.</div>
           </footer>
         </StoreProvider>
       </body>
